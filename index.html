@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda el Palomar</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="index.html">
+                <img src="img/Logo/LOGO-EL-PALOMAR-1.png" alt="Logo de la empresa" class="navbar-logo">
+                </a>
+            </div>
+            <span class="logo">Tienda el Palomar</span>
+            <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+            <div class="search-bar">
+                <input type="search" placeholder="Buscar productos...">
+                <button type="button">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        
+        <div class="container">
+            <ul>
+                <!-- Los enlaces del nav principal pueden seguir funcionando con scroll si se desea,
+                    o modificarse para usar la misma lógica JS que las tarjetas -->
+                <li><a href="#bienertarysalud">Bienestar y Salud</a></li>
+                <li><a href="#calzado">Calzado</a></li>
+                <li><a href="#jeanslevis">Jeans Levis</a></li>
+                <li><a href="#mediasdecompresion">Medeias de Compresión</a></li>
+                <li><a href="#portacarnets">Porta Carnets</a></li>
+                <li><a href="#solucionesmoviles">Soluciones Móviles</a></li>
+                
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="container">
+            <!-- Sección de tarjetas principales (visible inicialmente) -->
+            <section class="product-cards" id="main-product-cards">
+                <h1>Bienvenido a MiTienda</h1>
+                <p>Explora nuestras categorías de productos.</p>
+                <h2>Nuestros Productos Principales</h2>
+                <div class="cards-container">
+                    <div class="card">
+                        <h3>Bienestar y Salud</h3>
+                        <img src="img/Bienestar-y-Salud/bienestar y salud.png" alt="carta bienestar" class="carta bienestar">
+                        <ul>
+                            <li>Descubre lo último para tu salud</li>
+                        </ul>
+                        <a href="#" class="btn show-category-btn" data-target="#bienertarysalud">Ver más</a>
+                        
+                    </div>
+                    <div class="card">
+                        <h3>Calzado-AAA</h3>
+                        <img src="img/Calzado/Calzado-AAA/Calzado-para-Caballero/Nike/nike-air-360-caballero-azul.png" alt="carta calzado" class="carta calzado">
+                        <ul>
+                            <li>Calzado para toda la Familia</li>
+                        </ul>  
+                        <a href="#" class="btn show-category-btn" data-target="#calzado">Ver más</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Jeans Levis AAA</h3>
+                        <img src="img/Jeans-Levis-aaa/Levis-Azul-Verdoso.png" alt="carta jeans" class="carta jeans">
+                        <ul>
+                            <li>El jeans que buscabas</li>
+                        </ul>
+                        <a href="#" class="btn show-category-btn" data-target="#jeanslevis">Ver más</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Medias de Compresión</h3>
+                        <img src="img/Medias-Compresión/01.png" alt="carta medias" class="carta medias">
+                        <ul>
+                            <li>Para Mejorar tu Salud</li>
+                        </ul>
+                        <a href="#" class="btn show-category-btn" data-target="#mediasdecompresion">Ver más</a>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Porta Carnets</h3>
+                        <img src="img/Porta-Carnets/01.png" alt="carta porta carnets" class="carta porta-carnets">
+                        <p>Lleva tu Carnet con Estilo</p>
+                        <a href="#" class="btn show-category-btn" data-target="#portacarnets">Ver más</a>
+                    </div>
+                    <div class="card">
+                        <h3>Soluciones Móviles</h3>
+                        <img src="img/Soluciones-Moviles/Internet.png" alt="carta soluciones moviles" class="carta soluciones-moviles">
+                        <p>Soluciones para Ti</p>
+                        <a href="#" class="btn show-category-btn" data-target="#solucionesmoviles">Ver más</a>
+                </div>
+            </section>
+
+            <!-- Secciones de Categoría (ocultas inicialmente) -->
+            <section id="bienertarysalud" class="category-section hidden">
+                <button class="btn btn-back">← Volver</button>
+                <h2>Bienestar y Salud</h2>
+                <p>Explora los productos para el Bienertar y Salud.</p>
+                <div class="cards-container">
+                    <div class="card">
+                        <h4>Producto Bienestar y Salud</h4>
+                        <p>Descripción breve del producto.</p>
+                        <a href="#subproducto-bienestarysalud-1" class="btn">Ver subproducto</a>
+                    </div>
+                </div>
+                <div id="subproducto-bienertarysalud-1" class="subproduct-section">
+                    <h3>Bienvenidos a bienertar y salud</h3>
+                    <div class="card">
+                        <h4>Ashwagandha</h4>
+                        <img src="img/Bienestar-y-Salud/5ASWH SIN FONDO.png" alt="carta bienestar" class="carta bienestar">
+                        <p>Presentación: 100 cápsulas en gel
+                                <ul>
+                                    <li>Dosis Recomendada: 1-2 cápsulas al día</li>
+                                    <li>Beneficios:</li>
+                                        <li>✅ Reduce el estrés y la ansiedad</li>
+                                    <li>✅ Mejora la calidad del sueño</li>
+                                    <li>✅ Aumenta la energía y resistencia</li>
+                                    <li>✅ Potencia la concentración y claridad mental</li>
+                                    <li>✅ Equilibra las hormonas y mejora el estado de ánimo</li>
+                                </ul>
+                            <h4>Precio: $79,900</h4>
+                        <a href="https://web.whatsapp.com/send?phone=573205032772&text=Estoy interesado en el Ashwagandha " 
+        class="btn" 
+        target="_blank"
+        rel="noopener noreferrer">
+        Comprar
+    </a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="calzado" class="category-section hidden">
+                <button class="btn btn-back">← Volver</button>
+                <h2>calzado</h2>
+                <p>Encuentra las últimas tendencias en calzado.</p>
+                <div class="cards-container">
+                    <div class="card">
+                        <h4>Producto calzado 1</h4>
+                        <p>Descripción breve del producto.</p>
+                        <a href="#subproducto-calzado-1" class="btn">Ver subproducto</a>
+                    </div>
+                </div>
+                <div id="subproducto-calzado-1" class="subproduct-section">
+                    <h3>Subproducto de calzado 1</h3>
+                    <div class="card">
+                        <h4>Detalle Subproducto</h4>
+                        <p>Descripción detallada del subproducto de calzado.</p>
+                        <a href="#" class="btn">Comprar</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hogar" class="category-section hidden">
+                <button class="btn btn-back">← Volver</button>
+                <h2>Hogar</h2>
+                <p>Artículos para decorar y equipar tu hogar.</p>
+                <div class="cards-container">
+                    <div class="card">
+                        <h4>Producto Hogar 1</h4>
+                        <p>Descripción breve del producto.</p>
+                        <a href="#subproducto-hogar-1" class="btn">Ver subproducto</a>
+                    </div>
+                </div>
+                <div id="subproducto-hogar-1" class="subproduct-section">
+                    <h3>Subproducto de Hogar 1</h3>
+                    <div class="card">
+                        <h4>Detalle Subproducto</h4>
+                        <p>Descripción detallada del subproducto de hogar.</p>
+                        <a href="#" class="btn">Comprar</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="juguetes" class="category-section hidden">
+                <button class="btn btn-back">← Volver</button>
+                <h2>Juguetes</h2>
+                <p>La mejor diversión para niños y niñas.</p>
+                <div class="cards-container">
+                    <div class="card">
+                        <h4>Producto Juguetes 1</h4>
+                        <p>Descripción breve del producto.</p>
+                        <a href="#subproducto-juguetes-1" class="btn">Ver subproducto</a>
+                    </div>
+                </div>
+                <div id="subproducto-juguetes-1" class="subproduct-section">
+                    <h3>Subproducto de Juguetes 1</h3>
+                    <div class="card">
+                        <h4>Detalle Subproducto</h4>
+                        <p>Descripción detallada del subproducto de juguetes.</p>
+                        <a href="#" class="btn">Comprar</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="libros" class="category-section hidden">
+                <button class="btn btn-back">← Volver</button>
+                <h2>Libros</h2>
+                <p>Sumérgete en historias fascinantes.</p>
+                <div class="cards-container">
+                    <div class="card">
+                        <h4>Producto Libros 1</h4>
+                        <p>Descripción breve del producto.</p>
+                        <a href="#subproducto-libros-1" class="btn">Ver subproducto</a>
+                    </div>
+                </div>
+                <div id="subproducto-libros-1" class="subproduct-section">
+                    <h3>Subproducto de Libros 1</h3>
+                    <div class="card">
+                        <h4>Detalle Subproducto</h4>
+                        <p>Descripción detallada del subproducto de libros.</p>
+                        <a href="#" class="btn">Comprar</a>
+                    </div>
+                </div>
+            </section>
+            <!-- El comentario original ya no es necesario aquí -->
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+                <a href="#" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="mailto:tuemail@ejemplo.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy;jomar71 2025</p>
+            <p>Todos los derechos reservados.</p>
+          
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+<a href="https://wa.me/573205032772?text=Hola%2C%20estoy%20interesado%20en%20sus%20productos." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+</body>
+</html>
